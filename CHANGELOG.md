@@ -1,3 +1,15 @@
+# [v1.0.2](https://github.com/Muriel-Salvan/sem_ver_components/compare/v1.0.1...v1.0.2) (2026-12-02 18:03:43)
+
+## Global changes
+### Patches
+
+* [chore(deps): upgrade git gem dependency from ~> 5.4 to ~> 6.0](https://github.com/Muriel-Salvan/sem_ver_components/commit/ca13eecb97ff392313b779ba595b56a111514851)
+
+## Changes for deps
+### Patches
+
+* [chore(deps): upgrade git gem dependency from ~> 5.4 to ~> 6.0](https://github.com/Muriel-Salvan/sem_ver_components/commit/ca13eecb97ff392313b779ba595b56a111514851)
+
 # [v1.0.1](https://github.com/Muriel-Salvan/sem_ver_components/compare/v1.0.0...v1.0.1) (2026-09-10 12:46:52)
 
 ### Patches
