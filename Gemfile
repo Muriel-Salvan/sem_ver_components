@@ -4,8 +4,8 @@ gemspec
 
 # Test dependencies
 gem 'rspec', '~> 3.13'
-gem 'rubocop', '~> 1.86'
-gem 'rubocop-rspec', '~> 3.9'
-gem 'rubocop-yard', '~> 1.1'
-gem 'simplecov', '~> 0.22'
-gem 'simplecov-cobertura', '~> 3.2'
+gem 'rubocop', '~> 1.93'
+gem 'rubocop-rspec', '~> 3.11'
+gem 'rubocop-yard', '~> 1.4'
+gem 'simplecov', '~> 1.3'
+gem 'simplecov-cobertura', '~> 4.0'
