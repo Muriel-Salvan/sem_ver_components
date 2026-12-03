@@ -1,3 +1,15 @@
+# [v1.0.3](https://github.com/Muriel-Salvan/sem_ver_components/compare/v1.0.2...v1.0.3) (2026-12-03 17:17:55)
+
+## Global changes
+### Patches
+
+* [chore(deps): bump linter and coverage gems, enable rubocop-yard](https://github.com/Muriel-Salvan/sem_ver_components/commit/2a4b7235ab02af7fdb2048455ae4f33a121cf503)
+
+## Changes for deps
+### Patches
+
+* [chore(deps): bump linter and coverage gems, enable rubocop-yard](https://github.com/Muriel-Salvan/sem_ver_components/commit/2a4b7235ab02af7fdb2048455ae4f33a121cf503)
+
 # [v1.0.2](https://github.com/Muriel-Salvan/sem_ver_components/compare/v1.0.1...v1.0.2) (2026-12-02 18:03:43)
 
 ## Global changes
